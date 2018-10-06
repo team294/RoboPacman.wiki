@@ -15,3 +15,7 @@ will return the current X coordinate
 `int getPositionY()`
 will return the current Y coordinate
 
+
+`int Util.getDistance(x1, y1, x2, y2);`
+is a utility method that can be used to calculate the distance between two points.
+
