@@ -1,4 +1,4 @@
-# Welcome to # the RoboPacman2018 wiki!
+# Welcome to the RoboPacman2018 wiki!
 
 This project is designed to help students to prepare for the 2019 FRC season.
 As such, it is built with the new toolset that will be used next year.
