@@ -1,3 +1,6 @@
+RoboPacman commands are designed to introduce 
+[FRC Command Based Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88893)
+
 Commands and Command Groups should be used to control the actions of Pacman. A new Command should extend CommandBase and implement the following methods.
 
 `void initialize()`
