@@ -1,10 +1,9 @@
-# Welcome to the RoboPacman2018 wiki!
+# Welcome to the RoboPacman wiki!
 
-This project is designed to help students to prepare for the 2019 FRC season.
-As such, it is built with the new toolset that will be used next year.
+This project is designed to help students prepare for the 2019 FRC season.
+As such, it is built with the toolset that will be used next year (Visual Studio Code and Gradle).
 
-The project is built with Gradle and includes all the files necessary to open in Visual Studio Code.
-Any editor with Gradle support will work fine. For Eclipse, import as a Gradle project.
+The project includes all the files necessary to open in Visual Studio Code but any editor with Gradle support will work fine. For Eclipse, import as a Gradle project.
 
 To run the project from the command line type: gradle run
 
