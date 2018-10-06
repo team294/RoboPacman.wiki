@@ -1,3 +1,5 @@
+Ghosts can be detected using the sensor. The sensor is limited to a range of 100.
+
 `Robot.ghostSensor.getPing();`
 
 
